@@ -1,0 +1,4757 @@
+[
+ {
+  "file": "IMG_3849.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 118.0,
+  "contrast": 63.9,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1231.7,
+  "grad_std": 23.98,
+  "size_mb": 7.94,
+  "dup_vs_prev": {
+   "file": "IMG_3848.JPG",
+   "corr": 0.988,
+   "mad": 0.096
+  }
+ },
+ {
+  "file": "IMG_3848.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 117.6,
+  "contrast": 63.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1230.2,
+  "grad_std": 23.96,
+  "size_mb": 7.85,
+  "dup_vs_prev": {
+   "file": "IMG_3840.JPG",
+   "corr": 0.478,
+   "mad": 0.892
+  }
+ },
+ {
+  "file": "IMG_3853.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 118.5,
+  "contrast": 63.2,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1217.2,
+  "grad_std": 23.58,
+  "size_mb": 7.94,
+  "dup_vs_prev": {
+   "file": "IMG_3852.JPG",
+   "corr": 0.893,
+   "mad": 0.284
+  }
+ },
+ {
+  "file": "IMG_3850.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 119.6,
+  "contrast": 64.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1213.3,
+  "grad_std": 24.06,
+  "size_mb": 7.92,
+  "dup_vs_prev": {
+   "file": "IMG_3849.JPG",
+   "corr": 0.951,
+   "mad": 0.178
+  }
+ },
+ {
+  "file": "IMG_3851.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 119.6,
+  "contrast": 64.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1211.3,
+  "grad_std": 24.07,
+  "size_mb": 7.86,
+  "dup_vs_prev": {
+   "file": "IMG_3850.JPG",
+   "corr": 0.994,
+   "mad": 0.046
+  }
+ },
+ {
+  "file": "IMG_3852.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 119.6,
+  "contrast": 64.4,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1210.1,
+  "grad_std": 24.0,
+  "size_mb": 7.89,
+  "dup_vs_prev": {
+   "file": "IMG_3851.JPG",
+   "corr": 0.996,
+   "mad": 0.041
+  }
+ },
+ {
+  "file": "IMG_3631.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 136.3,
+  "contrast": 70.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1172.4,
+  "grad_std": 24.84,
+  "size_mb": 6.59,
+  "dup_vs_prev": {
+   "file": "IMG_3630.JPG",
+   "corr": 0.899,
+   "mad": 0.261
+  }
+ },
+ {
+  "file": "IMG_3882.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 106.6,
+  "contrast": 62.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1168.9,
+  "grad_std": 23.2,
+  "size_mb": 7.79,
+  "dup_vs_prev": {
+   "file": "IMG_3881.JPG",
+   "corr": 0.989,
+   "mad": 0.083
+  }
+ },
+ {
+  "file": "IMG_3861.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 108.9,
+  "contrast": 63.2,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1168.8,
+  "grad_std": 23.3,
+  "size_mb": 7.8,
+  "dup_vs_prev": {
+   "file": "IMG_3860.JPG",
+   "corr": 0.996,
+   "mad": 0.058
+  }
+ },
+ {
+  "file": "IMG_3860.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 109.3,
+  "contrast": 63.4,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1165.2,
+  "grad_std": 23.28,
+  "size_mb": 7.86,
+  "dup_vs_prev": {
+   "file": "IMG_3859.JPG",
+   "corr": 0.994,
+   "mad": 0.069
+  }
+ },
+ {
+  "file": "IMG_3880.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 107.0,
+  "contrast": 62.4,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1162.8,
+  "grad_std": 23.19,
+  "size_mb": 7.94,
+  "dup_vs_prev": {
+   "file": "IMG_3879.JPG",
+   "corr": 0.995,
+   "mad": 0.057
+  }
+ },
+ {
+  "file": "IMG_3629.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 145.4,
+  "contrast": 69.7,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1162.5,
+  "grad_std": 24.67,
+  "size_mb": 6.69,
+  "dup_vs_prev": {
+   "file": "IMG_3628.JPG",
+   "corr": 0.998,
+   "mad": 0.033
+  }
+ },
+ {
+  "file": "IMG_3874.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 107.8,
+  "contrast": 62.7,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1161.7,
+  "grad_std": 23.44,
+  "size_mb": 7.74,
+  "dup_vs_prev": {
+   "file": "IMG_3873.JPG",
+   "corr": 0.95,
+   "mad": 0.188
+  }
+ },
+ {
+  "file": "IMG_3630.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 144.6,
+  "contrast": 69.9,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1159.9,
+  "grad_std": 24.59,
+  "size_mb": 6.71,
+  "dup_vs_prev": {
+   "file": "IMG_3629.JPG",
+   "corr": 0.998,
+   "mad": 0.035
+  }
+ },
+ {
+  "file": "IMG_3878.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 107.4,
+  "contrast": 62.4,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1158.4,
+  "grad_std": 23.31,
+  "size_mb": 7.85,
+  "dup_vs_prev": {
+   "file": "IMG_3874.JPG",
+   "corr": 0.95,
+   "mad": 0.184
+  }
+ },
+ {
+  "file": "IMG_3859.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 109.8,
+  "contrast": 63.5,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1152.8,
+  "grad_std": 23.23,
+  "size_mb": 7.86,
+  "dup_vs_prev": {
+   "file": "IMG_3858.JPG",
+   "corr": 0.994,
+   "mad": 0.068
+  }
+ },
+ {
+  "file": "IMG_3881.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 106.8,
+  "contrast": 62.4,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 1152.6,
+  "grad_std": 23.13,
+  "size_mb": 7.88,
+  "dup_vs_prev": {
+   "file": "IMG_3880.JPG",
+   "corr": 0.995,
+   "mad": 0.052
+  }
+ },
+ {
+  "file": "IMG_3632.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 135.5,
+  "contrast": 71.0,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 1152.5,
+  "grad_std": 24.65,
+  "size_mb": 6.55,
+  "dup_vs_prev": {
+   "file": "IMG_3631.JPG",
+   "corr": 0.991,
+   "mad": 0.064
+  }
+ },
+ {
+  "file": "IMG_3628.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 145.4,
+  "contrast": 70.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1152.4,
+  "grad_std": 24.49,
+  "size_mb": 6.78,
+  "dup_vs_prev": {
+   "file": "IMG_3627.JPG",
+   "corr": 0.986,
+   "mad": 0.087
+  }
+ },
+ {
+  "file": "IMG_3627.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 143.6,
+  "contrast": 70.5,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1152.2,
+  "grad_std": 24.43,
+  "size_mb": 6.75,
+  "dup_vs_prev": {
+   "file": "IMG_3611.JPG",
+   "corr": 0.522,
+   "mad": 0.731
+  }
+ },
+ {
+  "file": "IMG_3879.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 107.2,
+  "contrast": 62.5,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1150.3,
+  "grad_std": 23.21,
+  "size_mb": 7.9,
+  "dup_vs_prev": {
+   "file": "IMG_3878.JPG",
+   "corr": 0.994,
+   "mad": 0.062
+  }
+ },
+ {
+  "file": "IMG_3885.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 104.5,
+  "contrast": 62.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1140.3,
+  "grad_std": 22.99,
+  "size_mb": 7.92,
+  "dup_vs_prev": {
+   "file": "IMG_3884.JPG",
+   "corr": 0.995,
+   "mad": 0.043
+  }
+ },
+ {
+  "file": "IMG_3884.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 104.7,
+  "contrast": 62.2,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1139.7,
+  "grad_std": 23.05,
+  "size_mb": 7.86,
+  "dup_vs_prev": {
+   "file": "IMG_3883.JPG",
+   "corr": 0.993,
+   "mad": 0.047
+  }
+ },
+ {
+  "file": "IMG_3886.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 104.7,
+  "contrast": 61.9,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1139.6,
+  "grad_std": 23.08,
+  "size_mb": 7.91,
+  "dup_vs_prev": {
+   "file": "IMG_3885.JPG",
+   "corr": 0.993,
+   "mad": 0.044
+  }
+ },
+ {
+  "file": "IMG_3858.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 110.6,
+  "contrast": 63.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1139.3,
+  "grad_std": 23.15,
+  "size_mb": 7.81,
+  "dup_vs_prev": {
+   "file": "IMG_3853.JPG",
+   "corr": 0.919,
+   "mad": 0.253
+  }
+ },
+ {
+  "file": "IMG_3889.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 105.6,
+  "contrast": 62.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1129.0,
+  "grad_std": 23.23,
+  "size_mb": 7.73,
+  "dup_vs_prev": {
+   "file": "IMG_3888.JPG",
+   "corr": 0.992,
+   "mad": 0.075
+  }
+ },
+ {
+  "file": "IMG_3894.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 108.4,
+  "contrast": 62.5,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1120.9,
+  "grad_std": 23.38,
+  "size_mb": 7.49,
+  "dup_vs_prev": {
+   "file": "IMG_3889.JPG",
+   "corr": 0.96,
+   "mad": 0.15
+  }
+ },
+ {
+  "file": "IMG_3638.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 131.8,
+  "contrast": 71.2,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 1119.9,
+  "grad_std": 24.02,
+  "size_mb": 6.73,
+  "dup_vs_prev": {
+   "file": "IMG_3637.JPG",
+   "corr": 0.986,
+   "mad": 0.088
+  }
+ },
+ {
+  "file": "IMG_3871.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 107.9,
+  "contrast": 63.7,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1118.8,
+  "grad_std": 23.3,
+  "size_mb": 7.92,
+  "dup_vs_prev": {
+   "file": "IMG_3870.JPG",
+   "corr": 0.996,
+   "mad": 0.052
+  }
+ },
+ {
+  "file": "IMG_3835.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 148.8,
+  "contrast": 64.7,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1117.1,
+  "grad_std": 25.85,
+  "size_mb": 6.42,
+  "dup_vs_prev": {
+   "file": "IMG_3834.JPG",
+   "corr": 0.987,
+   "mad": 0.078
+  }
+ },
+ {
+  "file": "IMG_3883.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 105.3,
+  "contrast": 62.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1116.6,
+  "grad_std": 23.04,
+  "size_mb": 7.73,
+  "dup_vs_prev": {
+   "file": "IMG_3882.JPG",
+   "corr": 0.974,
+   "mad": 0.12
+  }
+ },
+ {
+  "file": "IMG_3633.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 137.3,
+  "contrast": 70.6,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 1112.6,
+  "grad_std": 24.25,
+  "size_mb": 6.54,
+  "dup_vs_prev": {
+   "file": "IMG_3632.JPG",
+   "corr": 0.973,
+   "mad": 0.12
+  }
+ },
+ {
+  "file": "IMG_3840.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 147.0,
+  "contrast": 64.4,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1111.8,
+  "grad_std": 25.55,
+  "size_mb": 6.39,
+  "dup_vs_prev": {
+   "file": "IMG_3839.JPG",
+   "corr": 0.997,
+   "mad": 0.042
+  }
+ },
+ {
+  "file": "IMG_3870.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 108.1,
+  "contrast": 63.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1111.2,
+  "grad_std": 23.26,
+  "size_mb": 7.9,
+  "dup_vs_prev": {
+   "file": "IMG_3869.JPG",
+   "corr": 0.997,
+   "mad": 0.043
+  }
+ },
+ {
+  "file": "IMG_3833.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 148.0,
+  "contrast": 65.0,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1109.3,
+  "grad_std": 25.77,
+  "size_mb": 6.37,
+  "dup_vs_prev": {
+   "file": "IMG_3832.JPG",
+   "corr": 0.842,
+   "mad": 0.351
+  }
+ },
+ {
+  "file": "IMG_3887.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 105.5,
+  "contrast": 62.2,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1108.8,
+  "grad_std": 23.2,
+  "size_mb": 7.44,
+  "dup_vs_prev": {
+   "file": "IMG_3886.JPG",
+   "corr": 0.91,
+   "mad": 0.248
+  }
+ },
+ {
+  "file": "IMG_3839.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 146.6,
+  "contrast": 64.5,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1108.4,
+  "grad_std": 25.54,
+  "size_mb": 6.32,
+  "dup_vs_prev": {
+   "file": "IMG_3838.JPG",
+   "corr": 0.896,
+   "mad": 0.279
+  }
+ },
+ {
+  "file": "IMG_3634.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 137.5,
+  "contrast": 70.6,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 1107.5,
+  "grad_std": 24.18,
+  "size_mb": 6.53,
+  "dup_vs_prev": {
+   "file": "IMG_3633.JPG",
+   "corr": 0.998,
+   "mad": 0.032
+  }
+ },
+ {
+  "file": "IMG_3637.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 133.7,
+  "contrast": 71.0,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 1105.1,
+  "grad_std": 23.95,
+  "size_mb": 6.65,
+  "dup_vs_prev": {
+   "file": "IMG_3636.JPG",
+   "corr": 0.973,
+   "mad": 0.125
+  }
+ },
+ {
+  "file": "IMG_3888.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 105.6,
+  "contrast": 62.5,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1103.0,
+  "grad_std": 23.18,
+  "size_mb": 7.49,
+  "dup_vs_prev": {
+   "file": "IMG_3887.JPG",
+   "corr": 0.979,
+   "mad": 0.126
+  }
+ },
+ {
+  "file": "IMG_3869.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 108.0,
+  "contrast": 63.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1095.6,
+  "grad_std": 23.13,
+  "size_mb": 7.7,
+  "dup_vs_prev": {
+   "file": "IMG_3861.JPG",
+   "corr": 0.792,
+   "mad": 0.414
+  }
+ },
+ {
+  "file": "IMG_3834.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 148.1,
+  "contrast": 64.9,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1094.6,
+  "grad_std": 25.79,
+  "size_mb": 6.16,
+  "dup_vs_prev": {
+   "file": "IMG_3833.JPG",
+   "corr": 0.995,
+   "mad": 0.037
+  }
+ },
+ {
+  "file": "IMG_3873.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 107.5,
+  "contrast": 63.5,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1093.5,
+  "grad_std": 23.24,
+  "size_mb": 7.52,
+  "dup_vs_prev": {
+   "file": "IMG_3872.JPG",
+   "corr": 0.982,
+   "mad": 0.111
+  }
+ },
+ {
+  "file": "IMG_3635.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 137.1,
+  "contrast": 70.7,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 1086.4,
+  "grad_std": 24.0,
+  "size_mb": 6.58,
+  "dup_vs_prev": {
+   "file": "IMG_3634.JPG",
+   "corr": 0.995,
+   "mad": 0.048
+  }
+ },
+ {
+  "file": "IMG_3872.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 107.9,
+  "contrast": 63.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1085.1,
+  "grad_std": 23.28,
+  "size_mb": 7.38,
+  "dup_vs_prev": {
+   "file": "IMG_3871.JPG",
+   "corr": 0.996,
+   "mad": 0.054
+  }
+ },
+ {
+  "file": "IMG_3636(1).JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 136.5,
+  "contrast": 70.8,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 1084.0,
+  "grad_std": 24.0,
+  "size_mb": 6.54,
+  "dup_vs_prev": {
+   "file": "IMG_3635.JPG",
+   "corr": 0.999,
+   "mad": 0.021
+  }
+ },
+ {
+  "file": "IMG_3636.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 136.5,
+  "contrast": 70.8,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 1084.0,
+  "grad_std": 24.0,
+  "size_mb": 6.54,
+  "dup_vs_prev": {
+   "file": "IMG_3636(1).JPG",
+   "corr": 1.0,
+   "mad": 0.0
+  }
+ },
+ {
+  "file": "IMG_3639.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 126.7,
+  "contrast": 74.7,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 1035.7,
+  "grad_std": 23.44,
+  "size_mb": 6.39,
+  "dup_vs_prev": {
+   "file": "IMG_3638.JPG",
+   "corr": 0.958,
+   "mad": 0.151
+  }
+ },
+ {
+  "file": "IMG_3640.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 127.8,
+  "contrast": 74.5,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 1015.1,
+  "grad_std": 23.23,
+  "size_mb": 6.35,
+  "dup_vs_prev": {
+   "file": "IMG_3639.JPG",
+   "corr": 0.993,
+   "mad": 0.057
+  }
+ },
+ {
+  "file": "IMG_3593.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 154.2,
+  "contrast": 63.2,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 1007.4,
+  "grad_std": 20.74,
+  "size_mb": 7.94,
+  "dup_vs_prev": {
+   "file": "IMG_3592.JPG",
+   "corr": 0.972,
+   "mad": 0.13
+  }
+ },
+ {
+  "file": "IMG_3647.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 129.9,
+  "contrast": 74.3,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 998.0,
+  "grad_std": 23.04,
+  "size_mb": 6.22,
+  "dup_vs_prev": {
+   "file": "IMG_3646.JPG",
+   "corr": 0.999,
+   "mad": 0.027
+  }
+ },
+ {
+  "file": "IMG_3646.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 129.5,
+  "contrast": 74.3,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 992.0,
+  "grad_std": 23.07,
+  "size_mb": 6.25,
+  "dup_vs_prev": {
+   "file": "IMG_3645.JPG",
+   "corr": 0.999,
+   "mad": 0.019
+  }
+ },
+ {
+  "file": "IMG_3895.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 108.5,
+  "contrast": 62.2,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 989.5,
+  "grad_std": 23.02,
+  "size_mb": 7.0,
+  "dup_vs_prev": {
+   "file": "IMG_3894.JPG",
+   "corr": 0.952,
+   "mad": 0.182
+  }
+ },
+ {
+  "file": "IMG_3592.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 154.0,
+  "contrast": 63.0,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 986.6,
+  "grad_std": 20.68,
+  "size_mb": 7.84,
+  "dup_vs_prev": {
+   "file": "IMG_3591.JPG",
+   "corr": 0.984,
+   "mad": 0.099
+  }
+ },
+ {
+  "file": "IMG_3645.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 129.5,
+  "contrast": 74.3,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 984.8,
+  "grad_std": 23.01,
+  "size_mb": 6.29,
+  "dup_vs_prev": {
+   "file": "IMG_3644.JPG",
+   "corr": 0.999,
+   "mad": 0.027
+  }
+ },
+ {
+  "file": "IMG_3648.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 129.7,
+  "contrast": 74.3,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 982.4,
+  "grad_std": 23.24,
+  "size_mb": 6.21,
+  "dup_vs_prev": {
+   "file": "IMG_3647.JPG",
+   "corr": 0.991,
+   "mad": 0.049
+  }
+ },
+ {
+  "file": "IMG_3643.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 128.6,
+  "contrast": 74.3,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 979.6,
+  "grad_std": 22.88,
+  "size_mb": 6.3,
+  "dup_vs_prev": {
+   "file": "IMG_3642.JPG",
+   "corr": 0.98,
+   "mad": 0.1
+  }
+ },
+ {
+  "file": "IMG_3649.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 129.5,
+  "contrast": 74.4,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 979.4,
+  "grad_std": 23.32,
+  "size_mb": 6.26,
+  "dup_vs_prev": {
+   "file": "IMG_3648.JPG",
+   "corr": 0.988,
+   "mad": 0.044
+  }
+ },
+ {
+  "file": "IMG_3644.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 128.7,
+  "contrast": 74.3,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 978.0,
+  "grad_std": 22.92,
+  "size_mb": 6.3,
+  "dup_vs_prev": {
+   "file": "IMG_3643.JPG",
+   "corr": 1.0,
+   "mad": 0.013
+  }
+ },
+ {
+  "file": "IMG_3591.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 154.1,
+  "contrast": 63.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 969.4,
+  "grad_std": 20.66,
+  "size_mb": 7.78,
+  "dup_vs_prev": {
+   "file": "IMG_3578.JPG",
+   "corr": 0.818,
+   "mad": 0.37
+  }
+ },
+ {
+  "file": "IMG_3641.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 130.6,
+  "contrast": 74.2,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 963.9,
+  "grad_std": 23.14,
+  "size_mb": 6.24,
+  "dup_vs_prev": {
+   "file": "IMG_3640.JPG",
+   "corr": 0.953,
+   "mad": 0.154
+  }
+ },
+ {
+  "file": "IMG_3642.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 130.7,
+  "contrast": 74.2,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 952.0,
+  "grad_std": 22.85,
+  "size_mb": 6.21,
+  "dup_vs_prev": {
+   "file": "IMG_3641.JPG",
+   "corr": 0.996,
+   "mad": 0.022
+  }
+ },
+ {
+  "file": "IMG_3577.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 156.5,
+  "contrast": 65.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 896.5,
+  "grad_std": 20.5,
+  "size_mb": 7.95,
+  "dup_vs_prev": {
+   "file": "IMG_3574.JPG",
+   "corr": 0.424,
+   "mad": 0.848
+  }
+ },
+ {
+  "file": "IMG_3578.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 156.6,
+  "contrast": 65.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 895.2,
+  "grad_std": 20.53,
+  "size_mb": 7.9,
+  "dup_vs_prev": {
+   "file": "IMG_3577.JPG",
+   "corr": 0.997,
+   "mad": 0.034
+  }
+ },
+ {
+  "file": "IMG_3838.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 124.7,
+  "contrast": 67.1,
+  "dark_frac": 0.003,
+  "blown_frac": 0.0,
+  "sharpness": 798.9,
+  "grad_std": 23.29,
+  "size_mb": 5.86,
+  "dup_vs_prev": {
+   "file": "IMG_3836.JPG",
+   "corr": 0.97,
+   "mad": 0.135
+  }
+ },
+ {
+  "file": "IMG_3568.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 123.5,
+  "contrast": 66.8,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 798.0,
+  "grad_std": 26.11,
+  "size_mb": 6.77,
+  "dup_vs_prev": {
+   "file": "IMG_3567.JPG",
+   "corr": 1.0,
+   "mad": 0.016
+  }
+ },
+ {
+  "file": "IMG_3902.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 100.2,
+  "contrast": 60.3,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 797.8,
+  "grad_std": 20.31,
+  "size_mb": 7.59,
+  "dup_vs_prev": {
+   "file": "IMG_3901.JPG",
+   "corr": 0.934,
+   "mad": 0.187
+  }
+ },
+ {
+  "file": "IMG_3836.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 127.3,
+  "contrast": 66.3,
+  "dark_frac": 0.003,
+  "blown_frac": 0.0,
+  "sharpness": 793.6,
+  "grad_std": 23.23,
+  "size_mb": 5.97,
+  "dup_vs_prev": {
+   "file": "IMG_3835.JPG",
+   "corr": 0.949,
+   "mad": 0.195
+  }
+ },
+ {
+  "file": "IMG_3900.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 105.2,
+  "contrast": 61.0,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 789.3,
+  "grad_std": 20.09,
+  "size_mb": 7.23,
+  "dup_vs_prev": {
+   "file": "IMG_3899.JPG",
+   "corr": 0.413,
+   "mad": 0.927
+  }
+ },
+ {
+  "file": "IMG_3901.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 103.5,
+  "contrast": 61.4,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 787.7,
+  "grad_std": 19.98,
+  "size_mb": 7.47,
+  "dup_vs_prev": {
+   "file": "IMG_3900.JPG",
+   "corr": 0.951,
+   "mad": 0.158
+  }
+ },
+ {
+  "file": "IMG_3567.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 123.5,
+  "contrast": 66.9,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 786.3,
+  "grad_std": 26.0,
+  "size_mb": 6.78,
+  "dup_vs_prev": {
+   "file": "IMG_3566.JPG",
+   "corr": 0.999,
+   "mad": 0.024
+  }
+ },
+ {
+  "file": "IMG_3566.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 123.5,
+  "contrast": 67.0,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 785.5,
+  "grad_std": 25.97,
+  "size_mb": 6.79,
+  "dup_vs_prev": {
+   "file": "IMG_3565.JPG",
+   "corr": 0.955,
+   "mad": 0.166
+  }
+ },
+ {
+  "file": "IMG_3905.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 103.6,
+  "contrast": 62.5,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 782.6,
+  "grad_std": 20.41,
+  "size_mb": 7.56,
+  "dup_vs_prev": {
+   "file": "IMG_3904.JPG",
+   "corr": 0.945,
+   "mad": 0.162
+  }
+ },
+ {
+  "file": "IMG_3904.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 100.9,
+  "contrast": 61.3,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 768.6,
+  "grad_std": 20.05,
+  "size_mb": 7.58,
+  "dup_vs_prev": {
+   "file": "IMG_3903.JPG",
+   "corr": 0.947,
+   "mad": 0.172
+  }
+ },
+ {
+  "file": "IMG_3806.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 137.5,
+  "contrast": 67.1,
+  "dark_frac": 0.003,
+  "blown_frac": 0.0,
+  "sharpness": 765.3,
+  "grad_std": 22.58,
+  "size_mb": 5.99,
+  "dup_vs_prev": {
+   "file": "IMG_3805.JPG",
+   "corr": 0.974,
+   "mad": 0.112
+  }
+ },
+ {
+  "file": "IMG_3903.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 99.9,
+  "contrast": 60.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 764.8,
+  "grad_std": 19.85,
+  "size_mb": 7.44,
+  "dup_vs_prev": {
+   "file": "IMG_3902.JPG",
+   "corr": 0.938,
+   "mad": 0.196
+  }
+ },
+ {
+  "file": "IMG_3565.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 124.1,
+  "contrast": 66.7,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 762.8,
+  "grad_std": 25.65,
+  "size_mb": 6.8,
+  "dup_vs_prev": {
+   "file": "IMG_3564.JPG",
+   "corr": 0.991,
+   "mad": 0.074
+  }
+ },
+ {
+  "file": "IMG_3906.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 107.2,
+  "contrast": 63.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 761.9,
+  "grad_std": 20.23,
+  "size_mb": 7.29,
+  "dup_vs_prev": {
+   "file": "IMG_3905.JPG",
+   "corr": 0.915,
+   "mad": 0.237
+  }
+ },
+ {
+  "file": "IMG_3825.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 139.6,
+  "contrast": 68.3,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 760.9,
+  "grad_std": 23.26,
+  "size_mb": 5.87,
+  "dup_vs_prev": {
+   "file": "IMG_3822.JPG",
+   "corr": 0.953,
+   "mad": 0.16
+  }
+ },
+ {
+  "file": "IMG_3803.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 138.9,
+  "contrast": 66.5,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 759.6,
+  "grad_std": 22.72,
+  "size_mb": 5.97,
+  "dup_vs_prev": {
+   "file": "IMG_3801.JPG",
+   "corr": 0.968,
+   "mad": 0.103
+  }
+ },
+ {
+  "file": "IMG_3564.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 124.2,
+  "contrast": 66.6,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 754.5,
+  "grad_std": 25.5,
+  "size_mb": 6.81,
+  "dup_vs_prev": {
+   "file": "IMG_3562.JPG",
+   "corr": 0.869,
+   "mad": 0.311
+  }
+ },
+ {
+  "file": "IMG_3908.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 110.5,
+  "contrast": 63.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 752.8,
+  "grad_std": 20.18,
+  "size_mb": 7.23,
+  "dup_vs_prev": {
+   "file": "IMG_3907.JPG",
+   "corr": 0.956,
+   "mad": 0.154
+  }
+ },
+ {
+  "file": "IMG_3827.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 140.2,
+  "contrast": 68.0,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 748.4,
+  "grad_std": 23.18,
+  "size_mb": 5.8,
+  "dup_vs_prev": {
+   "file": "IMG_3825.JPG",
+   "corr": 0.996,
+   "mad": 0.038
+  }
+ },
+ {
+  "file": "IMG_3805.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 139.3,
+  "contrast": 66.4,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 743.4,
+  "grad_std": 22.62,
+  "size_mb": 5.79,
+  "dup_vs_prev": {
+   "file": "IMG_3803.JPG",
+   "corr": 0.998,
+   "mad": 0.028
+  }
+ },
+ {
+  "file": "IMG_3929.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 132.5,
+  "contrast": 63.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 736.5,
+  "grad_std": 21.95,
+  "size_mb": 7.07,
+  "dup_vs_prev": {
+   "file": "IMG_3928.JPG",
+   "corr": 0.986,
+   "mad": 0.059
+  }
+ },
+ {
+  "file": "IMG_3812.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 139.1,
+  "contrast": 66.3,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 734.0,
+  "grad_std": 22.89,
+  "size_mb": 5.78,
+  "dup_vs_prev": {
+   "file": "IMG_3811.JPG",
+   "corr": 0.989,
+   "mad": 0.101
+  }
+ },
+ {
+  "file": "IMG_3790.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 135.7,
+  "contrast": 65.2,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 729.1,
+  "grad_std": 22.51,
+  "size_mb": 6.55,
+  "dup_vs_prev": {
+   "file": "IMG_3789.JPG",
+   "corr": 0.931,
+   "mad": 0.187
+  }
+ },
+ {
+  "file": "IMG_3928.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 131.9,
+  "contrast": 64.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 729.0,
+  "grad_std": 21.71,
+  "size_mb": 7.13,
+  "dup_vs_prev": {
+   "file": "IMG_3927.JPG",
+   "corr": 0.981,
+   "mad": 0.078
+  }
+ },
+ {
+  "file": "IMG_3784.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 104.3,
+  "contrast": 52.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 726.0,
+  "grad_std": 16.92,
+  "size_mb": 7.66,
+  "dup_vs_prev": {
+   "file": "IMG_3688.JPG",
+   "corr": -0.061,
+   "mad": 1.19
+  }
+ },
+ {
+  "file": "IMG_3822.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 142.9,
+  "contrast": 66.6,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 725.8,
+  "grad_std": 22.87,
+  "size_mb": 5.64,
+  "dup_vs_prev": {
+   "file": "IMG_3821.JPG",
+   "corr": 0.998,
+   "mad": 0.027
+  }
+ },
+ {
+  "file": "IMG_3808.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 137.7,
+  "contrast": 67.1,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 723.4,
+  "grad_std": 22.1,
+  "size_mb": 5.9,
+  "dup_vs_prev": {
+   "file": "IMG_3806.JPG",
+   "corr": 0.993,
+   "mad": 0.034
+  }
+ },
+ {
+  "file": "IMG_3927.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 130.3,
+  "contrast": 64.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 722.4,
+  "grad_std": 21.48,
+  "size_mb": 7.17,
+  "dup_vs_prev": {
+   "file": "IMG_3926.JPG",
+   "corr": 0.983,
+   "mad": 0.074
+  }
+ },
+ {
+  "file": "IMG_3907.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 109.6,
+  "contrast": 63.9,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 721.4,
+  "grad_std": 20.08,
+  "size_mb": 6.95,
+  "dup_vs_prev": {
+   "file": "IMG_3906.JPG",
+   "corr": 0.939,
+   "mad": 0.195
+  }
+ },
+ {
+  "file": "IMG_3828.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 141.9,
+  "contrast": 67.1,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 717.5,
+  "grad_std": 22.82,
+  "size_mb": 5.73,
+  "dup_vs_prev": {
+   "file": "IMG_3827.JPG",
+   "corr": 0.979,
+   "mad": 0.102
+  }
+ },
+ {
+  "file": "IMG_3926.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 128.3,
+  "contrast": 64.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 714.9,
+  "grad_std": 21.36,
+  "size_mb": 7.13,
+  "dup_vs_prev": {
+   "file": "IMG_3908.JPG",
+   "corr": 0.645,
+   "mad": 0.595
+  }
+ },
+ {
+  "file": "IMG_3816.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 141.9,
+  "contrast": 66.4,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 714.3,
+  "grad_std": 22.63,
+  "size_mb": 5.78,
+  "dup_vs_prev": {
+   "file": "IMG_3815.JPG",
+   "corr": 1.0,
+   "mad": 0.009
+  }
+ },
+ {
+  "file": "IMG_3820.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 143.2,
+  "contrast": 66.5,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 714.3,
+  "grad_std": 22.82,
+  "size_mb": 5.69,
+  "dup_vs_prev": {
+   "file": "IMG_3816.JPG",
+   "corr": 0.994,
+   "mad": 0.048
+  }
+ },
+ {
+  "file": "IMG_3830.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 142.3,
+  "contrast": 66.8,
+  "dark_frac": 0.003,
+  "blown_frac": 0.0,
+  "sharpness": 712.9,
+  "grad_std": 22.35,
+  "size_mb": 5.68,
+  "dup_vs_prev": {
+   "file": "IMG_3828.JPG",
+   "corr": 0.988,
+   "mad": 0.052
+  }
+ },
+ {
+  "file": "IMG_3815.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 141.8,
+  "contrast": 66.4,
+  "dark_frac": 0.003,
+  "blown_frac": 0.0,
+  "sharpness": 712.0,
+  "grad_std": 22.65,
+  "size_mb": 5.72,
+  "dup_vs_prev": {
+   "file": "IMG_3812.JPG",
+   "corr": 0.921,
+   "mad": 0.199
+  }
+ },
+ {
+  "file": "IMG_3821.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 143.4,
+  "contrast": 66.4,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 711.0,
+  "grad_std": 22.79,
+  "size_mb": 5.75,
+  "dup_vs_prev": {
+   "file": "IMG_3820.JPG",
+   "corr": 1.0,
+   "mad": 0.013
+  }
+ },
+ {
+  "file": "IMG_3600.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 160.3,
+  "contrast": 62.4,
+  "dark_frac": 0.0,
+  "blown_frac": 0.007,
+  "sharpness": 709.9,
+  "grad_std": 17.39,
+  "size_mb": 7.47,
+  "dup_vs_prev": {
+   "file": "IMG_3599.JPG",
+   "corr": 0.946,
+   "mad": 0.174
+  }
+ },
+ {
+  "file": "IMG_3599.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 160.8,
+  "contrast": 61.4,
+  "dark_frac": 0.0,
+  "blown_frac": 0.009,
+  "sharpness": 708.9,
+  "grad_std": 17.46,
+  "size_mb": 7.54,
+  "dup_vs_prev": {
+   "file": "IMG_3593.JPG",
+   "corr": 0.736,
+   "mad": 0.472
+  }
+ },
+ {
+  "file": "IMG_3791.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 135.7,
+  "contrast": 65.2,
+  "dark_frac": 0.003,
+  "blown_frac": 0.0,
+  "sharpness": 704.7,
+  "grad_std": 22.38,
+  "size_mb": 6.49,
+  "dup_vs_prev": {
+   "file": "IMG_3790.JPG",
+   "corr": 0.986,
+   "mad": 0.06
+  }
+ },
+ {
+  "file": "IMG_3831.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 125.0,
+  "contrast": 69.0,
+  "dark_frac": 0.006,
+  "blown_frac": 0.0,
+  "sharpness": 703.7,
+  "grad_std": 23.04,
+  "size_mb": 5.89,
+  "dup_vs_prev": {
+   "file": "IMG_3830.JPG",
+   "corr": 0.858,
+   "mad": 0.337
+  }
+ },
+ {
+  "file": "IMG_3940.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 118.3,
+  "contrast": 65.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 703.4,
+  "grad_std": 21.16,
+  "size_mb": 7.19,
+  "dup_vs_prev": {
+   "file": "IMG_3939.JPG",
+   "corr": 0.892,
+   "mad": 0.242
+  }
+ },
+ {
+  "file": "IMG_3947.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 125.0,
+  "contrast": 64.9,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 701.5,
+  "grad_std": 21.22,
+  "size_mb": 7.0,
+  "dup_vs_prev": {
+   "file": "IMG_3946.JPG",
+   "corr": 0.992,
+   "mad": 0.072
+  }
+ },
+ {
+  "file": "IMG_3942.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 119.2,
+  "contrast": 65.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 694.8,
+  "grad_std": 21.13,
+  "size_mb": 7.12,
+  "dup_vs_prev": {
+   "file": "IMG_3941.JPG",
+   "corr": 0.999,
+   "mad": 0.028
+  }
+ },
+ {
+  "file": "IMG_3943.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 119.4,
+  "contrast": 65.2,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 694.4,
+  "grad_std": 21.13,
+  "size_mb": 7.07,
+  "dup_vs_prev": {
+   "file": "IMG_3942.JPG",
+   "corr": 0.998,
+   "mad": 0.032
+  }
+ },
+ {
+  "file": "IMG_3941.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 119.0,
+  "contrast": 65.2,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 693.6,
+  "grad_std": 21.14,
+  "size_mb": 7.08,
+  "dup_vs_prev": {
+   "file": "IMG_3940.JPG",
+   "corr": 0.998,
+   "mad": 0.03
+  }
+ },
+ {
+  "file": "IMG_3939.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 117.4,
+  "contrast": 65.5,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 693.4,
+  "grad_std": 21.22,
+  "size_mb": 7.04,
+  "dup_vs_prev": {
+   "file": "IMG_3938.JPG",
+   "corr": 0.994,
+   "mad": 0.056
+  }
+ },
+ {
+  "file": "IMG_3832.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 124.7,
+  "contrast": 69.2,
+  "dark_frac": 0.007,
+  "blown_frac": 0.0,
+  "sharpness": 692.7,
+  "grad_std": 23.03,
+  "size_mb": 5.88,
+  "dup_vs_prev": {
+   "file": "IMG_3831.JPG",
+   "corr": 0.997,
+   "mad": 0.033
+  }
+ },
+ {
+  "file": "IMG_3946.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 120.3,
+  "contrast": 65.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 688.2,
+  "grad_std": 21.12,
+  "size_mb": 7.03,
+  "dup_vs_prev": {
+   "file": "IMG_3945.JPG",
+   "corr": 0.998,
+   "mad": 0.031
+  }
+ },
+ {
+  "file": "IMG_3502.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 143.3,
+  "contrast": 53.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 687.6,
+  "grad_std": 18.38,
+  "size_mb": 6.92,
+  "dup_vs_prev": {
+   "file": "IMG_3501.JPG",
+   "corr": 0.994,
+   "mad": 0.065
+  }
+ },
+ {
+  "file": "IMG_3501.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 144.1,
+  "contrast": 54.0,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 686.5,
+  "grad_std": 18.39,
+  "size_mb": 6.9,
+  "dup_vs_prev": {
+   "file": "IMG_3500.JPG",
+   "corr": 0.662,
+   "mad": 0.555
+  }
+ },
+ {
+  "file": "IMG_3503.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 143.0,
+  "contrast": 53.3,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 685.9,
+  "grad_std": 18.36,
+  "size_mb": 6.91,
+  "dup_vs_prev": {
+   "file": "IMG_3502.JPG",
+   "corr": 0.997,
+   "mad": 0.045
+  }
+ },
+ {
+  "file": "IMG_3504.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 143.8,
+  "contrast": 52.5,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 685.8,
+  "grad_std": 18.57,
+  "size_mb": 6.83,
+  "dup_vs_prev": {
+   "file": "IMG_3503.JPG",
+   "corr": 0.977,
+   "mad": 0.111
+  }
+ },
+ {
+  "file": "IMG_3945.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 120.7,
+  "contrast": 65.7,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 682.8,
+  "grad_std": 21.08,
+  "size_mb": 6.98,
+  "dup_vs_prev": {
+   "file": "IMG_3944.JPG",
+   "corr": 0.999,
+   "mad": 0.019
+  }
+ },
+ {
+  "file": "IMG_3948.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 123.9,
+  "contrast": 64.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 682.8,
+  "grad_std": 21.16,
+  "size_mb": 6.77,
+  "dup_vs_prev": {
+   "file": "IMG_3947.JPG",
+   "corr": 0.971,
+   "mad": 0.13
+  }
+ },
+ {
+  "file": "IMG_3938.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 118.0,
+  "contrast": 65.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 682.6,
+  "grad_std": 21.18,
+  "size_mb": 6.93,
+  "dup_vs_prev": {
+   "file": "IMG_3937.JPG",
+   "corr": 0.988,
+   "mad": 0.079
+  }
+ },
+ {
+  "file": "IMG_3936.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 118.3,
+  "contrast": 65.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 682.2,
+  "grad_std": 21.16,
+  "size_mb": 7.03,
+  "dup_vs_prev": {
+   "file": "IMG_3935.JPG",
+   "corr": 0.983,
+   "mad": 0.1
+  }
+ },
+ {
+  "file": "IMG_3937.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 118.8,
+  "contrast": 65.9,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 682.2,
+  "grad_std": 21.2,
+  "size_mb": 6.98,
+  "dup_vs_prev": {
+   "file": "IMG_3936.JPG",
+   "corr": 0.999,
+   "mad": 0.028
+  }
+ },
+ {
+  "file": "IMG_3792.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 136.3,
+  "contrast": 65.1,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 681.4,
+  "grad_std": 22.21,
+  "size_mb": 6.47,
+  "dup_vs_prev": {
+   "file": "IMG_3791.JPG",
+   "corr": 0.99,
+   "mad": 0.047
+  }
+ },
+ {
+  "file": "IMG_3786.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 132.0,
+  "contrast": 66.3,
+  "dark_frac": 0.004,
+  "blown_frac": 0.0,
+  "sharpness": 679.6,
+  "grad_std": 21.39,
+  "size_mb": 6.56,
+  "dup_vs_prev": {
+   "file": "IMG_3785.JPG",
+   "corr": 0.994,
+   "mad": 0.051
+  }
+ },
+ {
+  "file": "IMG_3789.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 133.0,
+  "contrast": 65.9,
+  "dark_frac": 0.004,
+  "blown_frac": 0.0,
+  "sharpness": 674.9,
+  "grad_std": 21.39,
+  "size_mb": 6.55,
+  "dup_vs_prev": {
+   "file": "IMG_3788.JPG",
+   "corr": 0.996,
+   "mad": 0.04
+  }
+ },
+ {
+  "file": "IMG_3944.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 120.2,
+  "contrast": 65.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 674.5,
+  "grad_std": 20.99,
+  "size_mb": 6.99,
+  "dup_vs_prev": {
+   "file": "IMG_3943.JPG",
+   "corr": 0.959,
+   "mad": 0.149
+  }
+ },
+ {
+  "file": "IMG_3785.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 132.1,
+  "contrast": 66.4,
+  "dark_frac": 0.004,
+  "blown_frac": 0.0,
+  "sharpness": 669.1,
+  "grad_std": 21.21,
+  "size_mb": 6.52,
+  "dup_vs_prev": {
+   "file": "IMG_3784.JPG",
+   "corr": 0.142,
+   "mad": 1.133
+  }
+ },
+ {
+  "file": "IMG_3787.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 132.2,
+  "contrast": 66.1,
+  "dark_frac": 0.004,
+  "blown_frac": 0.0,
+  "sharpness": 667.4,
+  "grad_std": 21.33,
+  "size_mb": 6.53,
+  "dup_vs_prev": {
+   "file": "IMG_3786.JPG",
+   "corr": 0.999,
+   "mad": 0.018
+  }
+ },
+ {
+  "file": "IMG_3795.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 133.3,
+  "contrast": 65.8,
+  "dark_frac": 0.004,
+  "blown_frac": 0.0,
+  "sharpness": 666.4,
+  "grad_std": 22.0,
+  "size_mb": 6.43,
+  "dup_vs_prev": {
+   "file": "IMG_3794.JPG",
+   "corr": 0.999,
+   "mad": 0.014
+  }
+ },
+ {
+  "file": "IMG_3796.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 136.4,
+  "contrast": 65.1,
+  "dark_frac": 0.003,
+  "blown_frac": 0.0,
+  "sharpness": 662.4,
+  "grad_std": 21.72,
+  "size_mb": 6.45,
+  "dup_vs_prev": {
+   "file": "IMG_3795.JPG",
+   "corr": 0.962,
+   "mad": 0.141
+  }
+ },
+ {
+  "file": "IMG_3793.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 133.1,
+  "contrast": 65.8,
+  "dark_frac": 0.003,
+  "blown_frac": 0.0,
+  "sharpness": 661.7,
+  "grad_std": 22.05,
+  "size_mb": 6.43,
+  "dup_vs_prev": {
+   "file": "IMG_3792.JPG",
+   "corr": 0.983,
+   "mad": 0.098
+  }
+ },
+ {
+  "file": "IMG_3794.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 133.3,
+  "contrast": 65.8,
+  "dark_frac": 0.004,
+  "blown_frac": 0.0,
+  "sharpness": 661.5,
+  "grad_std": 21.99,
+  "size_mb": 6.44,
+  "dup_vs_prev": {
+   "file": "IMG_3793.JPG",
+   "corr": 0.997,
+   "mad": 0.038
+  }
+ },
+ {
+  "file": "IMG_3788.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 132.6,
+  "contrast": 66.1,
+  "dark_frac": 0.004,
+  "blown_frac": 0.0,
+  "sharpness": 660.6,
+  "grad_std": 21.29,
+  "size_mb": 6.53,
+  "dup_vs_prev": {
+   "file": "IMG_3787.JPG",
+   "corr": 0.997,
+   "mad": 0.034
+  }
+ },
+ {
+  "file": "IMG_3801.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 132.9,
+  "contrast": 65.7,
+  "dark_frac": 0.003,
+  "blown_frac": 0.0,
+  "sharpness": 657.1,
+  "grad_std": 21.5,
+  "size_mb": 6.49,
+  "dup_vs_prev": {
+   "file": "IMG_3800.JPG",
+   "corr": 1.0,
+   "mad": 0.015
+  }
+ },
+ {
+  "file": "IMG_3799.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 133.4,
+  "contrast": 65.5,
+  "dark_frac": 0.003,
+  "blown_frac": 0.0,
+  "sharpness": 652.7,
+  "grad_std": 21.47,
+  "size_mb": 6.48,
+  "dup_vs_prev": {
+   "file": "IMG_3798.JPG",
+   "corr": 0.978,
+   "mad": 0.109
+  }
+ },
+ {
+  "file": "IMG_3800.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 133.1,
+  "contrast": 65.6,
+  "dark_frac": 0.003,
+  "blown_frac": 0.0,
+  "sharpness": 651.7,
+  "grad_std": 21.48,
+  "size_mb": 6.49,
+  "dup_vs_prev": {
+   "file": "IMG_3799.JPG",
+   "corr": 1.0,
+   "mad": 0.016
+  }
+ },
+ {
+  "file": "IMG_3505.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 144.1,
+  "contrast": 53.0,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 650.0,
+  "grad_std": 18.3,
+  "size_mb": 6.63,
+  "dup_vs_prev": {
+   "file": "IMG_3504.JPG",
+   "corr": 0.98,
+   "mad": 0.119
+  }
+ },
+ {
+  "file": "IMG_3798.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 136.3,
+  "contrast": 65.2,
+  "dark_frac": 0.003,
+  "blown_frac": 0.0,
+  "sharpness": 646.9,
+  "grad_std": 21.59,
+  "size_mb": 6.44,
+  "dup_vs_prev": {
+   "file": "IMG_3797.JPG",
+   "corr": 0.999,
+   "mad": 0.024
+  }
+ },
+ {
+  "file": "IMG_3797.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 136.4,
+  "contrast": 65.1,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 645.5,
+  "grad_std": 21.62,
+  "size_mb": 6.41,
+  "dup_vs_prev": {
+   "file": "IMG_3796.JPG",
+   "corr": 1.0,
+   "mad": 0.01
+  }
+ },
+ {
+  "file": "IMG_3507.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 147.0,
+  "contrast": 54.7,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 632.5,
+  "grad_std": 18.43,
+  "size_mb": 6.66,
+  "dup_vs_prev": {
+   "file": "IMG_3506.JPG",
+   "corr": 0.994,
+   "mad": 0.061
+  }
+ },
+ {
+  "file": "IMG_3506.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 146.7,
+  "contrast": 54.7,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 626.5,
+  "grad_std": 18.33,
+  "size_mb": 6.61,
+  "dup_vs_prev": {
+   "file": "IMG_3505.JPG",
+   "corr": 0.899,
+   "mad": 0.234
+  }
+ },
+ {
+  "file": "IMG_3605.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 153.8,
+  "contrast": 62.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 620.3,
+  "grad_std": 16.65,
+  "size_mb": 7.33,
+  "dup_vs_prev": {
+   "file": "IMG_3604.JPG",
+   "corr": 0.812,
+   "mad": 0.364
+  }
+ },
+ {
+  "file": "IMG_3935.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 113.3,
+  "contrast": 67.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 619.2,
+  "grad_std": 20.91,
+  "size_mb": 6.65,
+  "dup_vs_prev": {
+   "file": "IMG_3934.JPG",
+   "corr": 0.995,
+   "mad": 0.051
+  }
+ },
+ {
+  "file": "IMG_3603.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 142.0,
+  "contrast": 64.5,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 616.7,
+  "grad_std": 16.66,
+  "size_mb": 7.48,
+  "dup_vs_prev": {
+   "file": "IMG_3602.JPG",
+   "corr": 0.94,
+   "mad": 0.189
+  }
+ },
+ {
+  "file": "IMG_3606.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 153.9,
+  "contrast": 62.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 613.6,
+  "grad_std": 16.62,
+  "size_mb": 7.33,
+  "dup_vs_prev": {
+   "file": "IMG_3605.JPG",
+   "corr": 0.999,
+   "mad": 0.015
+  }
+ },
+ {
+  "file": "IMG_3933.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 113.6,
+  "contrast": 67.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 613.5,
+  "grad_std": 20.9,
+  "size_mb": 6.58,
+  "dup_vs_prev": {
+   "file": "IMG_3932.JPG",
+   "corr": 0.906,
+   "mad": 0.233
+  }
+ },
+ {
+  "file": "IMG_3931.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 117.3,
+  "contrast": 68.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 609.1,
+  "grad_std": 20.79,
+  "size_mb": 6.66,
+  "dup_vs_prev": {
+   "file": "IMG_3930.JPG",
+   "corr": 0.997,
+   "mad": 0.029
+  }
+ },
+ {
+  "file": "IMG_3932.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 117.6,
+  "contrast": 68.0,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 603.4,
+  "grad_std": 20.73,
+  "size_mb": 6.62,
+  "dup_vs_prev": {
+   "file": "IMG_3931.JPG",
+   "corr": 0.999,
+   "mad": 0.018
+  }
+ },
+ {
+  "file": "IMG_3930.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 117.4,
+  "contrast": 67.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 599.1,
+  "grad_std": 20.62,
+  "size_mb": 6.61,
+  "dup_vs_prev": {
+   "file": "IMG_3929.JPG",
+   "corr": 0.952,
+   "mad": 0.174
+  }
+ },
+ {
+  "file": "IMG_3604.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 143.0,
+  "contrast": 64.7,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 595.3,
+  "grad_std": 16.58,
+  "size_mb": 7.31,
+  "dup_vs_prev": {
+   "file": "IMG_3603.JPG",
+   "corr": 0.986,
+   "mad": 0.092
+  }
+ },
+ {
+  "file": "IMG_3934.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 113.8,
+  "contrast": 67.7,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 595.2,
+  "grad_std": 20.82,
+  "size_mb": 6.43,
+  "dup_vs_prev": {
+   "file": "IMG_3933.JPG",
+   "corr": 0.995,
+   "mad": 0.05
+  }
+ },
+ {
+  "file": "IMG_3601.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 144.1,
+  "contrast": 65.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 592.1,
+  "grad_std": 16.56,
+  "size_mb": 7.35,
+  "dup_vs_prev": {
+   "file": "IMG_3600.JPG",
+   "corr": 0.823,
+   "mad": 0.338
+  }
+ },
+ {
+  "file": "IMG_3602.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 144.5,
+  "contrast": 65.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 587.8,
+  "grad_std": 16.48,
+  "size_mb": 7.31,
+  "dup_vs_prev": {
+   "file": "IMG_3601.JPG",
+   "corr": 0.998,
+   "mad": 0.027
+  }
+ },
+ {
+  "file": "IMG_4035.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 60.4,
+  "contrast": 37.7,
+  "dark_frac": 0.006,
+  "blown_frac": 0.0,
+  "sharpness": 586.9,
+  "grad_std": 16.9,
+  "size_mb": 7.91,
+  "dup_vs_prev": {
+   "file": "IMG_4033.JPG",
+   "corr": 0.815,
+   "mad": 0.372
+  }
+ },
+ {
+  "file": "IMG_3688.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 112.2,
+  "contrast": 54.5,
+  "dark_frac": 0.013,
+  "blown_frac": 0.0,
+  "sharpness": 577.0,
+  "grad_std": 15.9,
+  "size_mb": 7.94,
+  "dup_vs_prev": {
+   "file": "IMG_3686.JPG",
+   "corr": 0.93,
+   "mad": 0.233
+  }
+ },
+ {
+  "file": "IMG_3686.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 112.0,
+  "contrast": 54.6,
+  "dark_frac": 0.014,
+  "blown_frac": 0.0,
+  "sharpness": 569.7,
+  "grad_std": 15.89,
+  "size_mb": 7.87,
+  "dup_vs_prev": {
+   "file": "IMG_3685.JPG",
+   "corr": 0.948,
+   "mad": 0.206
+  }
+ },
+ {
+  "file": "IMG_3499.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 144.1,
+  "contrast": 61.7,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 557.3,
+  "grad_std": 18.3,
+  "size_mb": 5.92,
+  "dup_vs_prev": {
+   "file": "IMG_3496.JPG",
+   "corr": 0.845,
+   "mad": 0.307
+  }
+ },
+ {
+  "file": "IMG_3685.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 112.1,
+  "contrast": 55.1,
+  "dark_frac": 0.014,
+  "blown_frac": 0.0,
+  "sharpness": 552.3,
+  "grad_std": 15.93,
+  "size_mb": 7.79,
+  "dup_vs_prev": {
+   "file": "IMG_3682.JPG",
+   "corr": 0.481,
+   "mad": 0.834
+  }
+ },
+ {
+  "file": "IMG_3500.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 145.4,
+  "contrast": 61.9,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 542.1,
+  "grad_std": 18.26,
+  "size_mb": 5.76,
+  "dup_vs_prev": {
+   "file": "IMG_3499.JPG",
+   "corr": 0.989,
+   "mad": 0.08
+  }
+ },
+ {
+  "file": "IMG_3569.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 131.9,
+  "contrast": 59.4,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 536.7,
+  "grad_std": 21.06,
+  "size_mb": 6.52,
+  "dup_vs_prev": {
+   "file": "IMG_3568.JPG",
+   "corr": 0.706,
+   "mad": 0.51
+  }
+ },
+ {
+  "file": "IMG_3573.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 132.9,
+  "contrast": 59.0,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 534.7,
+  "grad_std": 21.13,
+  "size_mb": 6.49,
+  "dup_vs_prev": {
+   "file": "IMG_3572.JPG",
+   "corr": 0.996,
+   "mad": 0.053
+  }
+ },
+ {
+  "file": "IMG_3571.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 132.6,
+  "contrast": 59.1,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 534.5,
+  "grad_std": 21.08,
+  "size_mb": 6.52,
+  "dup_vs_prev": {
+   "file": "IMG_3570.JPG",
+   "corr": 0.993,
+   "mad": 0.06
+  }
+ },
+ {
+  "file": "IMG_3810.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 122.0,
+  "contrast": 66.1,
+  "dark_frac": 0.014,
+  "blown_frac": 0.0,
+  "sharpness": 533.9,
+  "grad_std": 20.53,
+  "size_mb": 5.55,
+  "dup_vs_prev": {
+   "file": "IMG_3808.JPG",
+   "corr": 0.927,
+   "mad": 0.205
+  }
+ },
+ {
+  "file": "IMG_3570.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 131.8,
+  "contrast": 59.2,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 531.4,
+  "grad_std": 21.0,
+  "size_mb": 6.48,
+  "dup_vs_prev": {
+   "file": "IMG_3569.JPG",
+   "corr": 0.999,
+   "mad": 0.02
+  }
+ },
+ {
+  "file": "IMG_3574.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 132.0,
+  "contrast": 59.4,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 531.1,
+  "grad_std": 21.06,
+  "size_mb": 6.46,
+  "dup_vs_prev": {
+   "file": "IMG_3573.JPG",
+   "corr": 0.996,
+   "mad": 0.048
+  }
+ },
+ {
+  "file": "IMG_3811.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 122.2,
+  "contrast": 66.0,
+  "dark_frac": 0.014,
+  "blown_frac": 0.0,
+  "sharpness": 528.1,
+  "grad_std": 20.6,
+  "size_mb": 5.47,
+  "dup_vs_prev": {
+   "file": "IMG_3810.JPG",
+   "corr": 0.998,
+   "mad": 0.021
+  }
+ },
+ {
+  "file": "IMG_3572.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 132.7,
+  "contrast": 59.1,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 527.1,
+  "grad_std": 20.98,
+  "size_mb": 6.49,
+  "dup_vs_prev": {
+   "file": "IMG_3571.JPG",
+   "corr": 0.999,
+   "mad": 0.023
+  }
+ },
+ {
+  "file": "IMG_4044.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 54.3,
+  "contrast": 35.7,
+  "dark_frac": 0.022,
+  "blown_frac": 0.0,
+  "sharpness": 520.3,
+  "grad_std": 16.27,
+  "size_mb": 7.69,
+  "dup_vs_prev": {
+   "file": "IMG_4039.JPG",
+   "corr": 0.593,
+   "mad": 0.548
+  }
+ },
+ {
+  "file": "IMG_3511.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 120.1,
+  "contrast": 65.0,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 508.1,
+  "grad_std": 17.15,
+  "size_mb": 6.43,
+  "dup_vs_prev": {
+   "file": "IMG_3510.JPG",
+   "corr": 0.998,
+   "mad": 0.033
+  }
+ },
+ {
+  "file": "IMG_3510.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 119.8,
+  "contrast": 65.0,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 502.4,
+  "grad_std": 17.03,
+  "size_mb": 6.45,
+  "dup_vs_prev": {
+   "file": "IMG_3509.JPG",
+   "corr": 0.992,
+   "mad": 0.06
+  }
+ },
+ {
+  "file": "IMG_4007.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 67.4,
+  "contrast": 40.2,
+  "dark_frac": 0.004,
+  "blown_frac": 0.0,
+  "sharpness": 500.0,
+  "grad_std": 16.35,
+  "size_mb": 7.85,
+  "dup_vs_prev": {
+   "file": "IMG_4006.JPG",
+   "corr": 0.756,
+   "mad": 0.402
+  }
+ },
+ {
+  "file": "IMG_3491.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 153.7,
+  "contrast": 65.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 491.8,
+  "grad_std": 17.78,
+  "size_mb": 5.52,
+  "dup_vs_prev": {
+   "file": "IMG_3490.JPG",
+   "corr": 0.839,
+   "mad": 0.314
+  }
+ },
+ {
+  "file": "IMG_3509.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 119.4,
+  "contrast": 64.9,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 491.3,
+  "grad_std": 17.0,
+  "size_mb": 6.4,
+  "dup_vs_prev": {
+   "file": "IMG_3508.JPG",
+   "corr": 0.997,
+   "mad": 0.039
+  }
+ },
+ {
+  "file": "IMG_4006.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 62.9,
+  "contrast": 38.4,
+  "dark_frac": 0.006,
+  "blown_frac": 0.0,
+  "sharpness": 490.7,
+  "grad_std": 16.19,
+  "size_mb": 7.85,
+  "dup_vs_prev": {
+   "file": "IMG_3948.JPG",
+   "corr": 0.229,
+   "mad": 1.034
+  }
+ },
+ {
+  "file": "IMG_3508.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 120.0,
+  "contrast": 65.3,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 484.8,
+  "grad_std": 16.97,
+  "size_mb": 6.36,
+  "dup_vs_prev": {
+   "file": "IMG_3507.JPG",
+   "corr": 0.705,
+   "mad": 0.46
+  }
+ },
+ {
+  "file": "IMG_3485.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 142.4,
+  "contrast": 67.4,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 484.5,
+  "grad_std": 16.93,
+  "size_mb": 6.01
+ },
+ {
+  "file": "IMG_4045.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 56.0,
+  "contrast": 36.3,
+  "dark_frac": 0.009,
+  "blown_frac": 0.0,
+  "sharpness": 482.1,
+  "grad_std": 14.94,
+  "size_mb": 7.72,
+  "dup_vs_prev": {
+   "file": "IMG_4044.JPG",
+   "corr": 0.733,
+   "mad": 0.259
+  }
+ },
+ {
+  "file": "IMG_3489.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 144.5,
+  "contrast": 68.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 477.6,
+  "grad_std": 16.85,
+  "size_mb": 5.86,
+  "dup_vs_prev": {
+   "file": "IMG_3485.JPG",
+   "corr": 0.936,
+   "mad": 0.166
+  }
+ },
+ {
+  "file": "IMG_3490.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 144.6,
+  "contrast": 68.9,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 474.4,
+  "grad_std": 16.79,
+  "size_mb": 5.8,
+  "dup_vs_prev": {
+   "file": "IMG_3489.JPG",
+   "corr": 0.998,
+   "mad": 0.031
+  }
+ },
+ {
+  "file": "IMG_3535.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 123.3,
+  "contrast": 65.8,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 464.4,
+  "grad_std": 16.03,
+  "size_mb": 6.97,
+  "dup_vs_prev": {
+   "file": "IMG_3511.JPG",
+   "corr": 0.575,
+   "mad": 0.654
+  }
+ },
+ {
+  "file": "IMG_3496.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 140.5,
+  "contrast": 69.3,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 459.4,
+  "grad_std": 17.59,
+  "size_mb": 5.17,
+  "dup_vs_prev": {
+   "file": "IMG_3495.JPG",
+   "corr": 0.983,
+   "mad": 0.063
+  }
+ },
+ {
+  "file": "IMG_4039.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 61.5,
+  "contrast": 37.6,
+  "dark_frac": 0.006,
+  "blown_frac": 0.0,
+  "sharpness": 453.1,
+  "grad_std": 16.35,
+  "size_mb": 7.77,
+  "dup_vs_prev": {
+   "file": "IMG_4035.JPG",
+   "corr": 0.832,
+   "mad": 0.349
+  }
+ },
+ {
+  "file": "IMG_3495.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 141.0,
+  "contrast": 68.9,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 449.6,
+  "grad_std": 17.73,
+  "size_mb": 5.24,
+  "dup_vs_prev": {
+   "file": "IMG_3491.JPG",
+   "corr": 0.957,
+   "mad": 0.163
+  }
+ },
+ {
+  "file": "IMG_4031.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 65.6,
+  "contrast": 38.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 432.2,
+  "grad_std": 15.71,
+  "size_mb": 7.65,
+  "dup_vs_prev": {
+   "file": "IMG_4030.JPG",
+   "corr": 0.992,
+   "mad": 0.06
+  }
+ },
+ {
+  "file": "IMG_3611.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 128.6,
+  "contrast": 63.7,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 423.5,
+  "grad_std": 14.48,
+  "size_mb": 7.03,
+  "dup_vs_prev": {
+   "file": "IMG_3610.JPG",
+   "corr": 0.997,
+   "mad": 0.041
+  }
+ },
+ {
+  "file": "IMG_3610.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 128.3,
+  "contrast": 63.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 420.6,
+  "grad_std": 14.49,
+  "size_mb": 7.05,
+  "dup_vs_prev": {
+   "file": "IMG_3609.JPG",
+   "corr": 0.995,
+   "mad": 0.046
+  }
+ },
+ {
+  "file": "IMG_4030.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 65.2,
+  "contrast": 38.0,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 418.7,
+  "grad_std": 15.58,
+  "size_mb": 7.61,
+  "dup_vs_prev": {
+   "file": "IMG_4029.JPG",
+   "corr": 0.871,
+   "mad": 0.27
+  }
+ },
+ {
+  "file": "IMG_3550.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 138.2,
+  "contrast": 68.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 416.2,
+  "grad_std": 17.64,
+  "size_mb": 6.57,
+  "dup_vs_prev": {
+   "file": "IMG_3535.JPG",
+   "corr": 0.662,
+   "mad": 0.639
+  }
+ },
+ {
+  "file": "IMG_4033.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 66.5,
+  "contrast": 39.0,
+  "dark_frac": 0.005,
+  "blown_frac": 0.0,
+  "sharpness": 414.3,
+  "grad_std": 15.72,
+  "size_mb": 7.91,
+  "dup_vs_prev": {
+   "file": "IMG_4031.JPG",
+   "corr": 0.366,
+   "mad": 0.859
+  }
+ },
+ {
+  "file": "IMG_4026.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 63.9,
+  "contrast": 37.4,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 412.8,
+  "grad_std": 15.24,
+  "size_mb": 7.69,
+  "dup_vs_prev": {
+   "file": "IMG_4025.JPG",
+   "corr": 0.996,
+   "mad": 0.051
+  }
+ },
+ {
+  "file": "IMG_4027.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 63.8,
+  "contrast": 37.4,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 409.2,
+  "grad_std": 15.22,
+  "size_mb": 7.61,
+  "dup_vs_prev": {
+   "file": "IMG_4026.JPG",
+   "corr": 0.995,
+   "mad": 0.043
+  }
+ },
+ {
+  "file": "IMG_4029.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 64.0,
+  "contrast": 37.4,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 406.2,
+  "grad_std": 15.22,
+  "size_mb": 7.49,
+  "dup_vs_prev": {
+   "file": "IMG_4028.JPG",
+   "corr": 0.998,
+   "mad": 0.032
+  }
+ },
+ {
+  "file": "IMG_4028.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 63.9,
+  "contrast": 37.6,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 403.4,
+  "grad_std": 15.15,
+  "size_mb": 7.5,
+  "dup_vs_prev": {
+   "file": "IMG_4027.JPG",
+   "corr": 0.987,
+   "mad": 0.099
+  }
+ },
+ {
+  "file": "IMG_4025.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 64.0,
+  "contrast": 37.7,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 398.2,
+  "grad_std": 15.2,
+  "size_mb": 7.48,
+  "dup_vs_prev": {
+   "file": "IMG_4024.JPG",
+   "corr": 0.985,
+   "mad": 0.092
+  }
+ },
+ {
+  "file": "IMG_4024.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 64.0,
+  "contrast": 38.0,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 389.1,
+  "grad_std": 15.19,
+  "size_mb": 7.38,
+  "dup_vs_prev": {
+   "file": "IMG_4023.JPG",
+   "corr": 0.974,
+   "mad": 0.133
+  }
+ },
+ {
+  "file": "IMG_3609.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 123.9,
+  "contrast": 63.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 388.8,
+  "grad_std": 14.16,
+  "size_mb": 6.93,
+  "dup_vs_prev": {
+   "file": "IMG_3608.JPG",
+   "corr": 0.981,
+   "mad": 0.084
+  }
+ },
+ {
+  "file": "IMG_4023.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 63.7,
+  "contrast": 37.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 387.4,
+  "grad_std": 15.27,
+  "size_mb": 7.32,
+  "dup_vs_prev": {
+   "file": "IMG_4022.JPG",
+   "corr": 0.696,
+   "mad": 0.499
+  }
+ },
+ {
+  "file": "IMG_3608.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 124.2,
+  "contrast": 63.0,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 382.5,
+  "grad_std": 14.09,
+  "size_mb": 6.89,
+  "dup_vs_prev": {
+   "file": "IMG_3607.JPG",
+   "corr": 0.978,
+   "mad": 0.087
+  }
+ },
+ {
+  "file": "IMG_3607.JPG",
+  "size": [
+   3648,
+   5472
+  ],
+  "orientation": "portrait",
+  "brightness": 125.1,
+  "contrast": 62.2,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 375.4,
+  "grad_std": 13.99,
+  "size_mb": 6.91,
+  "dup_vs_prev": {
+   "file": "IMG_3606.JPG",
+   "corr": 0.918,
+   "mad": 0.224
+  }
+ },
+ {
+  "file": "IMG_3554.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 128.4,
+  "contrast": 70.2,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 366.1,
+  "grad_std": 17.27,
+  "size_mb": 6.4,
+  "dup_vs_prev": {
+   "file": "IMG_3553.JPG",
+   "corr": 0.999,
+   "mad": 0.023
+  }
+ },
+ {
+  "file": "IMG_3556.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 131.1,
+  "contrast": 70.4,
+  "dark_frac": 0.003,
+  "blown_frac": 0.0,
+  "sharpness": 365.5,
+  "grad_std": 17.45,
+  "size_mb": 6.33,
+  "dup_vs_prev": {
+   "file": "IMG_3555.JPG",
+   "corr": 0.993,
+   "mad": 0.049
+  }
+ },
+ {
+  "file": "IMG_3552.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 127.9,
+  "contrast": 70.6,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 364.1,
+  "grad_std": 17.21,
+  "size_mb": 6.39,
+  "dup_vs_prev": {
+   "file": "IMG_3550.JPG",
+   "corr": 0.98,
+   "mad": 0.108
+  }
+ },
+ {
+  "file": "IMG_3555.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 130.8,
+  "contrast": 70.3,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 363.3,
+  "grad_std": 17.28,
+  "size_mb": 6.31,
+  "dup_vs_prev": {
+   "file": "IMG_3554.JPG",
+   "corr": 0.962,
+   "mad": 0.142
+  }
+ },
+ {
+  "file": "IMG_3558.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 130.5,
+  "contrast": 70.8,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 360.9,
+  "grad_std": 17.3,
+  "size_mb": 6.25,
+  "dup_vs_prev": {
+   "file": "IMG_3557.JPG",
+   "corr": 0.999,
+   "mad": 0.027
+  }
+ },
+ {
+  "file": "IMG_3553.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 128.2,
+  "contrast": 70.4,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 359.9,
+  "grad_std": 17.13,
+  "size_mb": 6.36,
+  "dup_vs_prev": {
+   "file": "IMG_3552.JPG",
+   "corr": 0.998,
+   "mad": 0.03
+  }
+ },
+ {
+  "file": "IMG_3557.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 131.0,
+  "contrast": 70.7,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 355.7,
+  "grad_std": 17.24,
+  "size_mb": 6.25,
+  "dup_vs_prev": {
+   "file": "IMG_3556.JPG",
+   "corr": 0.992,
+   "mad": 0.04
+  }
+ },
+ {
+  "file": "IMG_3897.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 124.3,
+  "contrast": 61.2,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 338.0,
+  "grad_std": 17.22,
+  "size_mb": 6.4,
+  "dup_vs_prev": {
+   "file": "IMG_3895.JPG",
+   "corr": 0.537,
+   "mad": 0.84
+  }
+ },
+ {
+  "file": "IMG_3559.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 124.6,
+  "contrast": 66.5,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 333.9,
+  "grad_std": 16.67,
+  "size_mb": 6.39,
+  "dup_vs_prev": {
+   "file": "IMG_3558.JPG",
+   "corr": 0.944,
+   "mad": 0.15
+  }
+ },
+ {
+  "file": "IMG_3899.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 125.2,
+  "contrast": 61.0,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 333.2,
+  "grad_std": 17.29,
+  "size_mb": 6.36,
+  "dup_vs_prev": {
+   "file": "IMG_3898.JPG",
+   "corr": 0.996,
+   "mad": 0.035
+  }
+ },
+ {
+  "file": "IMG_3561.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 124.5,
+  "contrast": 67.4,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 333.0,
+  "grad_std": 16.57,
+  "size_mb": 6.4,
+  "dup_vs_prev": {
+   "file": "IMG_3560.JPG",
+   "corr": 0.993,
+   "mad": 0.06
+  }
+ },
+ {
+  "file": "IMG_3562.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 124.2,
+  "contrast": 67.4,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 333.0,
+  "grad_std": 16.59,
+  "size_mb": 6.4,
+  "dup_vs_prev": {
+   "file": "IMG_3561.JPG",
+   "corr": 0.999,
+   "mad": 0.018
+  }
+ },
+ {
+  "file": "IMG_3898.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 125.0,
+  "contrast": 61.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 331.4,
+  "grad_std": 17.27,
+  "size_mb": 6.37,
+  "dup_vs_prev": {
+   "file": "IMG_3897.JPG",
+   "corr": 0.992,
+   "mad": 0.057
+  }
+ },
+ {
+  "file": "IMG_3560.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 124.1,
+  "contrast": 66.7,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 323.8,
+  "grad_std": 16.46,
+  "size_mb": 6.28,
+  "dup_vs_prev": {
+   "file": "IMG_3559.JPG",
+   "corr": 0.994,
+   "mad": 0.049
+  }
+ },
+ {
+  "file": "IMG_4020.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 59.0,
+  "contrast": 40.4,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 266.6,
+  "grad_std": 14.01,
+  "size_mb": 6.71,
+  "dup_vs_prev": {
+   "file": "IMG_4019.JPG",
+   "corr": 0.994,
+   "mad": 0.064
+  }
+ },
+ {
+  "file": "IMG_4011.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 60.8,
+  "contrast": 42.2,
+  "dark_frac": 0.006,
+  "blown_frac": 0.0,
+  "sharpness": 260.2,
+  "grad_std": 13.94,
+  "size_mb": 6.58,
+  "dup_vs_prev": {
+   "file": "IMG_4010.JPG",
+   "corr": 0.824,
+   "mad": 0.365
+  }
+ },
+ {
+  "file": "IMG_4019.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 58.4,
+  "contrast": 40.3,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 254.8,
+  "grad_std": 13.88,
+  "size_mb": 6.62,
+  "dup_vs_prev": {
+   "file": "IMG_4018.JPG",
+   "corr": 0.996,
+   "mad": 0.055
+  }
+ },
+ {
+  "file": "IMG_3665.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 163.4,
+  "contrast": 52.4,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 251.6,
+  "grad_std": 15.92,
+  "size_mb": 5.17,
+  "dup_vs_prev": {
+   "file": "IMG_3661.JPG",
+   "corr": 0.808,
+   "mad": 0.253
+  }
+ },
+ {
+  "file": "IMG_4021.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 56.9,
+  "contrast": 40.0,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 251.1,
+  "grad_std": 13.85,
+  "size_mb": 6.49,
+  "dup_vs_prev": {
+   "file": "IMG_4020.JPG",
+   "corr": 0.945,
+   "mad": 0.188
+  }
+ },
+ {
+  "file": "IMG_4017.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 59.2,
+  "contrast": 40.7,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 245.0,
+  "grad_std": 13.9,
+  "size_mb": 6.57,
+  "dup_vs_prev": {
+   "file": "IMG_4016.JPG",
+   "corr": 0.808,
+   "mad": 0.371
+  }
+ },
+ {
+  "file": "IMG_4010.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 60.9,
+  "contrast": 40.1,
+  "dark_frac": 0.005,
+  "blown_frac": 0.0,
+  "sharpness": 243.5,
+  "grad_std": 13.42,
+  "size_mb": 6.69,
+  "dup_vs_prev": {
+   "file": "IMG_4009.JPG",
+   "corr": 0.969,
+   "mad": 0.153
+  }
+ },
+ {
+  "file": "IMG_4022.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 57.3,
+  "contrast": 39.8,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 242.3,
+  "grad_std": 13.75,
+  "size_mb": 6.53,
+  "dup_vs_prev": {
+   "file": "IMG_4021.JPG",
+   "corr": 0.982,
+   "mad": 0.11
+  }
+ },
+ {
+  "file": "IMG_4013.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 56.8,
+  "contrast": 38.7,
+  "dark_frac": 0.004,
+  "blown_frac": 0.0,
+  "sharpness": 227.5,
+  "grad_std": 13.62,
+  "size_mb": 6.53,
+  "dup_vs_prev": {
+   "file": "IMG_4012.JPG",
+   "corr": 0.77,
+   "mad": 0.413
+  }
+ },
+ {
+  "file": "IMG_4018.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 59.7,
+  "contrast": 41.0,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 225.0,
+  "grad_std": 13.76,
+  "size_mb": 6.57,
+  "dup_vs_prev": {
+   "file": "IMG_4017.JPG",
+   "corr": 0.968,
+   "mad": 0.152
+  }
+ },
+ {
+  "file": "IMG_4014.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 57.8,
+  "contrast": 39.2,
+  "dark_frac": 0.003,
+  "blown_frac": 0.0,
+  "sharpness": 224.3,
+  "grad_std": 13.36,
+  "size_mb": 6.57,
+  "dup_vs_prev": {
+   "file": "IMG_4013.JPG",
+   "corr": 0.975,
+   "mad": 0.105
+  }
+ },
+ {
+  "file": "IMG_3661.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 167.0,
+  "contrast": 50.1,
+  "dark_frac": 0.001,
+  "blown_frac": 0.0,
+  "sharpness": 222.2,
+  "grad_std": 14.96,
+  "size_mb": 4.95,
+  "dup_vs_prev": {
+   "file": "IMG_3649.JPG",
+   "corr": 0.411,
+   "mad": 0.86
+  }
+ },
+ {
+  "file": "IMG_4012.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 60.8,
+  "contrast": 41.8,
+  "dark_frac": 0.005,
+  "blown_frac": 0.0,
+  "sharpness": 218.4,
+  "grad_std": 13.44,
+  "size_mb": 6.51,
+  "dup_vs_prev": {
+   "file": "IMG_4011.JPG",
+   "corr": 0.917,
+   "mad": 0.242
+  }
+ },
+ {
+  "file": "IMG_3682.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 167.0,
+  "contrast": 51.4,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 217.0,
+  "grad_std": 14.05,
+  "size_mb": 5.42,
+  "dup_vs_prev": {
+   "file": "IMG_3681.JPG",
+   "corr": 0.995,
+   "mad": 0.042
+  }
+ },
+ {
+  "file": "IMG_3681.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 167.7,
+  "contrast": 51.2,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 216.1,
+  "grad_std": 14.09,
+  "size_mb": 5.55,
+  "dup_vs_prev": {
+   "file": "IMG_3678.JPG",
+   "corr": 0.916,
+   "mad": 0.135
+  }
+ },
+ {
+  "file": "IMG_3675.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 170.7,
+  "contrast": 48.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 213.8,
+  "grad_std": 13.72,
+  "size_mb": 5.47,
+  "dup_vs_prev": {
+   "file": "IMG_3674.JPG",
+   "corr": 0.802,
+   "mad": 0.239
+  }
+ },
+ {
+  "file": "IMG_3678.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 168.6,
+  "contrast": 50.2,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 213.0,
+  "grad_std": 13.79,
+  "size_mb": 5.61,
+  "dup_vs_prev": {
+   "file": "IMG_3677.JPG",
+   "corr": 0.996,
+   "mad": 0.039
+  }
+ },
+ {
+  "file": "IMG_3677.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 169.2,
+  "contrast": 49.8,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 211.0,
+  "grad_std": 13.78,
+  "size_mb": 5.52,
+  "dup_vs_prev": {
+   "file": "IMG_3676.JPG",
+   "corr": 0.985,
+   "mad": 0.058
+  }
+ },
+ {
+  "file": "IMG_3676.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 170.6,
+  "contrast": 49.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 208.7,
+  "grad_std": 13.63,
+  "size_mb": 5.47,
+  "dup_vs_prev": {
+   "file": "IMG_3675.JPG",
+   "corr": 0.969,
+   "mad": 0.079
+  }
+ },
+ {
+  "file": "IMG_3674.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 167.7,
+  "contrast": 51.5,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 207.9,
+  "grad_std": 13.88,
+  "size_mb": 5.5,
+  "dup_vs_prev": {
+   "file": "IMG_3670.JPG",
+   "corr": 0.986,
+   "mad": 0.055
+  }
+ },
+ {
+  "file": "IMG_3670.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 168.3,
+  "contrast": 51.2,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 202.5,
+  "grad_std": 13.75,
+  "size_mb": 5.49,
+  "dup_vs_prev": {
+   "file": "IMG_3668.JPG",
+   "corr": 0.982,
+   "mad": 0.089
+  }
+ },
+ {
+  "file": "IMG_4016.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 55.8,
+  "contrast": 37.0,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 201.1,
+  "grad_std": 12.87,
+  "size_mb": 6.52,
+  "dup_vs_prev": {
+   "file": "IMG_4015.JPG",
+   "corr": 0.855,
+   "mad": 0.289
+  }
+ },
+ {
+  "file": "IMG_3668.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 170.5,
+  "contrast": 50.1,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 200.9,
+  "grad_std": 13.56,
+  "size_mb": 5.3,
+  "dup_vs_prev": {
+   "file": "IMG_3667.JPG",
+   "corr": 0.986,
+   "mad": 0.061
+  }
+ },
+ {
+  "file": "IMG_3667.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 171.2,
+  "contrast": 49.5,
+  "dark_frac": 0.0,
+  "blown_frac": 0.0,
+  "sharpness": 199.5,
+  "grad_std": 13.33,
+  "size_mb": 5.27,
+  "dup_vs_prev": {
+   "file": "IMG_3665.JPG",
+   "corr": 0.787,
+   "mad": 0.433
+  }
+ },
+ {
+  "file": "IMG_4015.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 55.4,
+  "contrast": 37.1,
+  "dark_frac": 0.002,
+  "blown_frac": 0.0,
+  "sharpness": 199.0,
+  "grad_std": 12.82,
+  "size_mb": 6.5,
+  "dup_vs_prev": {
+   "file": "IMG_4014.JPG",
+   "corr": 0.858,
+   "mad": 0.272
+  }
+ },
+ {
+  "file": "IMG_4009.JPG",
+  "size": [
+   5472,
+   3648
+  ],
+  "orientation": "landscape",
+  "brightness": 59.8,
+  "contrast": 39.0,
+  "dark_frac": 0.005,
+  "blown_frac": 0.0,
+  "sharpness": 167.4,
+  "grad_std": 12.47,
+  "size_mb": 6.52,
+  "dup_vs_prev": {
+   "file": "IMG_4007.JPG",
+   "corr": 0.794,
+   "mad": 0.372
+  }
+ }
+]
