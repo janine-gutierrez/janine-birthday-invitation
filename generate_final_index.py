@@ -11,7 +11,7 @@ html_content = r"""<!DOCTYPE html>
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;1,6..96,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400;1,600&family=Outfit:wght@300&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Pinyon+Script&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="assets/vendor/lenis.css" />
 <link rel="stylesheet" href="assets/css/tailwind.css" />
-<link rel="stylesheet" href="styles.css?v=61" />
+<link rel="stylesheet" href="styles.css?v=64" />
 <noscript>
 <style>
   .preloader, #gate, .cursor, .grain { display: none !important; }
@@ -647,7 +647,6 @@ Join us for Janine&rsquo;s 18th birthday debut celebration at 7 Corehouse in Bal
 <div class="rsvp-container">
 <div class="rule" style="margin-bottom: 2rem;">
 <span class="mono rule__label" style="color: #D9B87A;">VI. Your Reply</span>
-<span class="mono rule__meta" style="color: rgba(255,250,243,0.6);">Kindly reply by 10 October 2026</span>
 </div>
 
 <div class="rsvp-two-col">
@@ -823,7 +822,7 @@ With love, Janine &amp; the Gutierrez family.
 <script src="assets/vendor/gsap.min.js"></script>
 <script src="assets/vendor/ScrollTrigger.min.js"></script>
 <script src="assets/vendor/lenis.min.js"></script>
-<script src="script.js?v=38"></script>
+<script src="script.js?v=39"></script>
 <script>
   document.querySelectorAll("[data-albums-link]").forEach(function (link) {
     link.addEventListener("click", function (event) {

@@ -15804,3 +15804,290 @@ html {
     }
   }
 }
+
+/* ==========================================================================
+   RSVP PASS + VI. YOUR REPLY — contrast fixes (desktop and mobile)
+   ========================================================================== */
+
+.pass {
+  background: linear-gradient(135deg, #fdf0f7, #f7dcec) !important;
+  border: 1px solid #c98ab5 !important;
+  color: #4a2a42 !important;
+}
+
+.pass::before {
+  border: 1px dashed rgba(138, 74, 120, 0.45) !important;
+}
+
+.pass__top {
+  border-bottom: 1px solid rgba(138, 74, 120, 0.35) !important;
+}
+
+.pass__brand,
+.pass__top .mono {
+  color: #8a4a78 !important;
+  font-size: 13px !important;
+  letter-spacing: 0.28em !important;
+}
+
+.pass__name {
+  color: #3a1530 !important;
+  font-family: var(--font-display) !important;
+  font-size: clamp(30px, 4vw, 44px) !important;
+  font-weight: 500 !important;
+  line-height: 1.05 !important;
+  text-align: center !important;
+}
+
+.pass__for {
+  color: #5a1f4d !important;
+  font-size: 14px !important;
+  letter-spacing: 0.3em !important;
+  text-transform: uppercase !important;
+}
+
+/* Secondary pass fields, if present. */
+.pass__code,
+.pass__cell strong {
+  color: #3a1530 !important;
+  font-size: 16px !important;
+}
+
+.pass__code small,
+.pass__cell span {
+  color: #8a4a78 !important;
+  font-size: 12px !important;
+}
+
+.pass__foot {
+  color: #8a4a78 !important;
+  font-size: 12px !important;
+}
+
+.pass__message {
+  color: #4a2a42 !important;
+  font-size: 16px !important;
+}
+
+.pass__stamp,
+.pass__monogram span,
+.pass__kicker {
+  color: #8a4a78 !important;
+  font-size: 12px !important;
+  letter-spacing: 0.2em !important;
+}
+
+/* Confirmed check badge, top right. */
+.pass::after {
+  content: "✓";
+  position: absolute;
+  top: 1.1rem;
+  right: 1.1rem;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid #b0568f;
+  border-radius: 50%;
+  background: #fff;
+  color: #b0568f;
+  font-family: var(--font-display);
+  font-size: 22px;
+  line-height: 1;
+  box-shadow: 0 6px 18px rgba(58, 22, 48, 0.12);
+  pointer-events: none;
+}
+
+/* Pass actions: readable pills on the dark page background. */
+.pass-actions {
+  gap: 14px;
+}
+
+.pass-actions .btn-line {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 14px 24px;
+  border-radius: 999px;
+  border: 1px solid rgba(253, 240, 247, 0.7) !important;
+  background: rgba(253, 240, 247, 0.08) !important;
+  color: #fdf0f7 !important;
+  font-size: 12px !important;
+  letter-spacing: 0.18em !important;
+  text-transform: uppercase !important;
+  font-family: var(--font-mono) !important;
+}
+
+.pass-actions .btn-line:hover,
+.pass-actions .btn-line:focus-visible {
+  background: #d68fbf !important;
+  color: #3a1630 !important;
+  border-color: #d68fbf !important;
+}
+
+.pass-actions #printPass {
+  background: #d68fbf !important;
+  border-color: #d68fbf !important;
+  color: #3a1630 !important;
+}
+
+.pass-actions #printPass:hover,
+.pass-actions #printPass:focus-visible {
+  background: #e2a3c9 !important;
+  color: #3a1630 !important;
+  border-color: #e2a3c9 !important;
+}
+
+.pass-actions #editReply:hover,
+.pass-actions #editReply:focus-visible {
+  background: #d68fbf !important;
+  color: #3a1630 !important;
+  border-color: #d68fbf !important;
+}
+
+/* VI. YOUR REPLY: form labels, fields, messages and the reply line. */
+.field__label {
+  color: rgba(253, 240, 247, 0.82) !important;
+}
+
+.field__input--underline::placeholder {
+  color: rgba(255, 249, 252, 0.75) !important;
+}
+
+.field__count {
+  color: rgba(253, 240, 247, 0.72) !important;
+}
+
+.field__error,
+.form-success,
+.success-message,
+.rsvp-success {
+  color: #f0b9d8 !important;
+}
+
+.form-note {
+  color: rgba(253, 240, 247, 0.7) !important;
+}
+
+.choice__sub {
+  color: rgba(253, 240, 247, 0.72) !important;
+}
+
+.rsvp__info-label {
+  color: rgba(253, 240, 247, 0.8) !important;
+}
+
+.rsvp-info-label,
+.rsvp__info-label {
+  color: rgba(253, 240, 247, 0.82) !important;
+}
+
+.rsvp-info-val {
+  color: #fce4f2 !important;
+}
+
+.rsvp__meta,
+.rsvp__meta .mono,
+.rsvp__deadline,
+.rsvp__privacy,
+.rsvp__footnote {
+  color: rgba(253, 240, 247, 0.75) !important;
+}
+
+.badge--clean {
+  color: #f0b9d8 !important;
+}
+
+/* Print: only the pass, black on white, one page. */
+@media print {
+  @page {
+    margin: 12mm;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+  }
+
+  body > *:not(main) {
+    display: none !important;
+  }
+
+  main > *:not(#rsvp) {
+    display: none !important;
+  }
+
+  .rsvp {
+    display: block !important;
+    background: #fff !important;
+    padding: 0 !important;
+    border: 0 !important;
+  }
+
+  .rsvp::before,
+  .rsvp .rule,
+  .rsvp__intro,
+  .rsvp__left-col,
+  .rsvp__form,
+  .pass-actions {
+    display: none !important;
+  }
+
+  .rsvp .wrap,
+  .rsvp__grid,
+  .rsvp__right-col,
+  .pass-shell,
+  .pass-stage {
+    display: block !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: none !important;
+    background: #fff !important;
+  }
+
+  .pass {
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 18mm !important;
+    background: #fff !important;
+    color: #000 !important;
+    border: 1px solid #000 !important;
+    box-shadow: none !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .pass::before {
+    border: 1px solid #000 !important;
+  }
+
+  .pass::after {
+    display: none !important;
+  }
+
+  .pass,
+  .pass *,
+  .pass *::before,
+  .pass *::after {
+    color: #000 !important;
+    background: transparent !important;
+    border-color: #000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  .pass {
+    background: #fff !important;
+  }
+
+  .pass__top {
+    border-bottom: 1px solid #000 !important;
+  }
+
+  .pass__code,
+  .pass__grid {
+    border-color: #000 !important;
+  }
+}

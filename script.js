@@ -21,7 +21,7 @@ const FLOWER_CONFIG = {
 var COURT_DATA = {
   roses: [
     "Jameson Gutierrez", "Jc Gabriel Gutierrez", "Jayden Carl Gutierrez", "Mc Grady Gutierrez",
-    "John Lloyd Gutierrez", "Rolljohn Villaruel", "Patric Paul Gutierrez", "Marc Johnvic Bugawan",
+    "John Lloyd Gutierrez", "Sir Kiel Santos", "Patric Paul Gutierrez", "Marc Johnvic Bugawan",
     "Prince Carl Tena", "Leenmar Gutierrez", "Asley Kerby Montejo", "French Arvee Montejo",
     "R-g Jerome Gutierrez", "Juzzrey Cais", "Romar Gutierrez", "Arnold Montejo", "Roberto Gutierrez", "Humphry Gutierrez"
   ],
@@ -31,22 +31,25 @@ var COURT_DATA = {
     "Rey Ven Bitong", "Rhon Jay Raz", "Yzabelle Oreña", "Gelene Tena", "Tim Valdez", "Shakira Balery Cuento", "Berna Bautista", "Marilou Gutierrez"
   ],
   treasures: [
-    "Anabelle Serdeña", "Cyren Gutierrez", "Eden Tena", "Ikang Villaflor", "Alexis Ann Barcelona",
-    "Krisha Nazarel Cuento", "Marjorie Gutierrez", "Kayrie Flora", "Yra Angela Cabuñalda", "Fathima Abdul-Muthalef",
+    "Cyren Gutierrez", "Janice Sindac", "Ikang Villaflor", "Alexis Ann Barcelona",
+    "Krisha Nazarel Cuento", "Marjorie Gutierrez", "Kayrie Flora", "Jackie Sindac",
+    "Yra Angela Cabuñalda", "Fathima Abdul-Muthalef",
     "Jomar Valdez", "Johannes Espinosa", "Mhacrain Angara", "Rain Arron Pimentel", "Andrei Ade", "Kristian Ignacio", "Dean Lester Tandet", "John Arzhel De Castro"
   ],
   shoes: [
     "Stefany Herminigildo", "Nica Vitug", "Mhara Gutierrez", "Jamaica Raile Gutierrez", "Gale Padayao", "Shane Irish Cuento", "Allaisa Vicente", "Gellie Mae Villaganas", "Rhean Joyce Siblang", "Imran Chris Gutierrez", "Dann Aizel Ruzol", "John Lloyd Sindac", "Heazer Catipon", "Mc Lene Clarito", "Zander Mercado", "Rolljohn Villaruel", "Ceejay Jocson"
   ],
   bluebills: [
-    "Macoy Bautista", "R-g Jerome Gutierrez", "Joanne Gutierrez", "Yvette Montejo", "Mira Flor Mercado",
-    "French Arvee Montejo", "Cryrille Batallones", "Anna Amparo", "Neogelio Bautista", "Dhan Roque",
-    "Lizeth Delos Santos", "Vanessa De Asis", "Rhonnel Martinez", "Roberto Gutierrez", "Asher Bihasa", "Warren Cais", "Liezel Amatorio", "Olive Pimentel"
+    "Macoy Bautista", "R-g Jerome Gutierrez", "Joanne Gutierrez", "Yvette Montejo", "Manilyn Perea",
+    "Mira Flor Mercado", "French Arvee Montejo", "Cryrille Batallones", "Anna Amparo", "Neogelio Bautista",
+    "Dhan Roque", "Lizeth Delos Santos", "Vanessa De Asis", "Rhonnel Martinez", "Roberto Gutierrez", "Asher Bihasa",
+    "Liezel Amatorio", "Olive Pimentel"
   ],
   shots: [
     "French Arvee Montejo", "Asley Kerby Montejo", "R-g Jerome Gutierrez", "Leenmar Gutierrez", "John Cyrille Batallones",
     "Patric Paul Gutierrez", "Marc Johnvic Bugawan", "Rolljohn Villaruel", "Sir Kiel Santos", "John Arzhel De Castro",
-    "Dean Lester Tandet", "Heazer Catipon", "Imran Chris Gutierrez", "Kristian Ignacio", "Andrei Ade", "Ceejay Jocson", "Jadelord Mislang", "Zander Mercado"
+    "Dean Lester Tandet", "Rhon Jay Raz", "Imran Chris Gutierrez", "Kristian Ignacio", "Andrei Ade", "Ceejay Jocson",
+    "Jadelord Mislang", "Zander Mercado"
   ],
   family: [
     { num: "MOTHER", name: "Mrs. Name Surname" }, { num: "FATHER", name: "Mr. Name Surname" },
